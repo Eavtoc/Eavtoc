@@ -50,4 +50,3 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 </div>
 
-<img src="./footer-bg.jpg" width="100%" alt="" />
