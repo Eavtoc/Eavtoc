@@ -1,4 +1,4 @@
-<img src="./banner-aldi.jpg" width="100%" alt="Aldi Sudibyo" />
+<img src="./banner-hujan.gif" width="100%" alt="Aldi Sudibyo" />
 
 <div align="center">
 
