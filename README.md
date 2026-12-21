@@ -41,11 +41,11 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 <div align="center">
 
-<a href="mailto:me@eavtoc.biz.id"><img src="./kontak-email.svg" width="38" alt="Email" /></a>
-<a href="https://wa.me/6285174137427"><img src="./kontak-whatsapp.svg" width="38" alt="WhatsApp" /></a>
-<a href="https://t.me/eavtoc"><img src="./kontak-telegram.svg" width="38" alt="Telegram" /></a>
-<a href="https://instagram.com/itsallofme_a"><img src="./kontak-instagram.svg" width="38" alt="Instagram" /></a>
-<a href="https://tiktok.com/@eavtoc_a"><img src="./kontak-tiktok.svg" width="38" alt="TikTok" /></a>
-<a href="https://x.com/eavtoc_a"><img src="./kontak-x.svg" width="38" alt="X" /></a>
+<a href="mailto:me@eavtoc.biz.id"><img src="./kontak-email.svg" width="35" alt="Email" /></a>
+<a href="https://wa.me/6285174137427"><img src="./kontak-whatsapp.svg" width="35" alt="WhatsApp" /></a>
+<a href="https://t.me/eavtoc"><img src="./kontak-telegram.svg" width="35" alt="Telegram" /></a>
+<a href="https://instagram.com/itsallofme_a"><img src="./kontak-instagram.svg" width="35" alt="Instagram" /></a>
+<a href="https://tiktok.com/@eavtoc_a"><img src="./kontak-tiktok.svg" width="35" alt="TikTok" /></a>
+<a href="https://x.com/eavtoc_a"><img src="./kontak-x.svg" width="35" alt="X" /></a>
 
 </div>
