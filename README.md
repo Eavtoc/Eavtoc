@@ -1,53 +1,45 @@
-<img src="https://i.ibb.co/T0ch9fG/pp2.png" width="100%" alt="profile" border="0"/>
-<div>
-<img width="337" src="https://i.ibb.co/s1PLVNZ/pp3.png" align=right />
-<br/>
-<img src="./img/AboutMe-elaina.png" width="488" />
-<br/>
-<br/>
-<br/>
+<div align="center">
 
-- Name: **Aldi Sudibyo** / **レイドー・サトリア**
+# Aldi Sudibyo
 
-- Residing in: **Java Island, Indonesia**
+### Teknisi Elektrikal & Mekanik · Editor Video · AI-Assisted Web Developer
 
-- Field of Study: **Computer Science**
+Blora, Jawa Tengah, Indonesia
 
-- Proficient in: **GNU/Linux** and **FreeBSD**
+[Portofolio](https://eavtoc.biz.id) · [eavtoc.my.id](https://eavtoc.my.id) · [Email](mailto:me@eavtoc.biz.id) · [Telegram](https://t.me/eavtoc) · [Instagram](https://instagram.com/itsallofme_a) · [TikTok](https://tiktok.com/@eavtoc_a)
 
-- Skilled in: **JavaScript**, **TypeScript**, **PHP**, **Go**, and **Python**
-
-- Highly experienced with: **Docker**, **Cloudflare**, **Vercel**, and **CI/CD**
-
-- Languages: Bahasa Indonesia, Bahasa Melayu, English, and 日本語
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=elliottophellia&layout=pie&hide_border=true&langs_count=5&theme=transparent&title_color=539BF5&text_color=ADBAC7&text_bold=true" align=right />
-<br/>
-<br/>
-<img src="./img/Repo-elaina.png" width="488" />
-<br/>
-<br/>
-  
-- 📗 [***elliottophellia/proxylist***](https://github.com/elliottophellia/proxylist) <br/>
-  The Ultimate Checked Proxy List - Update Every 20 Minutes
-- 📘 [***elliottophellia/adlist***](https://github.com/elliottophellia/adlist) <br/>
-  The Ultimate Advertisement List - Update Weekly
-- 📙 [***elliottophellia/ophellia***](https://github.com/elliottophellia/ophellia) <br/>
-  A cutting-edge PHP 7.4+ webshell designed for advanced penetration testing and educational exploration.
-- 📒 [***elliottophellia/aizawa***](https://github.com/elliottophellia/aizawa) <br/>
-  Simple command-line webshell that executes commands via the HTTP request in order to avoid any WAF or IDS while bypassing disable_function.
-  
-<img src="https://i.ibb.co/YWjgGF4/pp1.png" width="270" align="right" />
-<br/>
-<img src="./img/banner-elainaa.png" width="500" /><br/>
-<sub>“People with evil intent can do evil things without lying. And not all liars are evil.” – Elaina&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;contact : me@eavtoc-a.my.id</sub>
-<br/><br/>
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=elliottophellia&no-bg=true&no-frame=true&rank=-?&theme=darkhub" align="center"/>
-<br/><br/>
-<p align='center'>
-<a href="#"><img src="https://img.shields.io/badge/%23-DAC6C2?style=for-the-badge"/></a> <a href="https://eavtoc-a.my.id"><img src="https://img.shields.io/badge/WEBSITE-DAC6C2?style=for-the-badge"/></a> <a href="https://facebook.com/eavtoc_a"><img src="https://img.shields.io/badge/FACEBOOK-DAC6C2?style=for-the-badge"/></a> <a href="https://twitter.com/eavtoc_a"><img src="https://img.shields.io/badge/TWITTER-DAC6C2?style=for-the-badge"/></a> <a href="https://instagram.com/itsallofme_a"><img src="https://img.shields.io/badge/INSTAGRAM-DAC6C2?style=for-the-badge"/></a> <a href="https://threads.net/@eavtoc_a"><img src="https://img.shields.io/badge/THREAD-DAC6C2?style=for-the-badge"/></a> <a href="https://t.me/eavtoc"><img src="https://img.shields.io/badge/TELEGRAM-DAC6C2?style=for-the-badge"/></a> <a href="https://linkedin.com/in/eavtoc"><img src="https://img.shields.io/badge/LINKEDIN-DAC6C2?style=for-the-badge"/></a> <a href="#"><img src="https://img.shields.io/badge/%23-DAC6C2?style=for-the-badge"/></a>
-</p>
-<img src="https://i.ibb.co/5r2WJZy/Elaina-With-Effective-Python-1-2.webp" width="100%" align="center" />
 </div>
 
-[<img src="https://api.gitsponsors.com/api/badge/img?id=346749557" height="20">](https://api.gitsponsors.com/api/badge/link?p=JkDWF0gOVEimlkpCoj9xdBoXWRGMbNfC0sdrwf6txoPa2MbIgkrRU/ljgEoDE4FbnuOrOOGP6M3FRH0FiNXgAzbxT/vy0OFdhjDMmPjK/hX7U4wVUoW0rlYMC+8edaOCPVsffLSP6WXb0NnBzHcqgmp2sGBh5gMJiqIgtICOspk=)
+---
+
+## Tentang Saya
+
+Saya berpengalaman menangani pemeliharaan di shelter PLN Icon Plus, perbaikan perangkat keras, perbaikan perangkat lunak, dan pekerjaan lapangan di kawasan industri. Terbiasa bekerja dalam tim dengan target waktu.
+
+Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedit video, dan terus belajar hal baru.
+
+## Keahlian
+
+- Pemeliharaan shelter: panel listrik, AC, genset, dan baterai
+- Servis perangkat mobile: ganti LCD, baterai, konektor, diagnosa mati total dan bootloop, custom ROM
+- Helper welder
+- Barista
+- Editor video dan clipper
+- Pengembangan web berbantuan AI: HTML, CSS, JavaScript, GitHub, Netlify, Cloudflare
+
+## Proyek
+
+- [eavtoc.my.id](https://eavtoc.my.id) — web top up game dengan pemesanan lewat WhatsApp
+- [Portofolio](https://eavtoc.biz.id) — portofolio pribadi dua bahasa, Indonesia dan English
+- [Auto Caption](https://eavtoc-auto-caption-app.netlify.app) — aplikasi subtitle otomatis dengan ekspor .srt dan .vtt
+- [Ardhana Clip](https://eavtoc-ardhana-clip.netlify.app) — alat potong klip video rasio 9:16 dan 16:9
+- Clipper Video — klip video pendek untuk campaign brand di TikTok
+
+## Kontak
+
+- Email: [me@eavtoc.biz.id](mailto:me@eavtoc.biz.id)
+- WhatsApp: [chat langsung](https://wa.me/6285174137427)
+- Telegram: [@eavtoc](https://t.me/eavtoc)
+- Instagram: [@itsallofme_a](https://instagram.com/itsallofme_a)
+- TikTok: [@eavtoc_a](https://tiktok.com/@eavtoc_a)
+- X: [@eavtoc_a](https://x.com/eavtoc_a)
