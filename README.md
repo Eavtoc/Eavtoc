@@ -1,3 +1,5 @@
+<img src="./banner.jpg" width="100%" alt="Shelter PLN Icon Plus" />
+
 <div align="center">
 
 # Aldi Sudibyo
