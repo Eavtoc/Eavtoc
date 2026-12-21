@@ -50,4 +50,4 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=90&section=footer" width="100%" alt="" />
+<img src="./footer-bg.jpg" width="100%" alt="" />
