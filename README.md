@@ -1,3 +1,5 @@
+<img src="./header-bg-readme.jpg" width="100%" alt="Aldi Sudibyo" />
+
 <img src="./foto-aldi-banner.jpg" width="100%" alt="Aldi Sudibyo" />
 
 <div align="center">
@@ -41,13 +43,6 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 <div align="center">
 
-<a href="mailto:me@eavtoc.biz.id"><img src="./kontak-email.svg" width="35" alt="Email" /></a>
-<a href="https://wa.me/6285174137427"><img src="./kontak-whatsapp.svg" width="35" alt="WhatsApp" /></a>
-<a href="https://t.me/eavtoc"><img src="./kontak-telegram.svg" width="35" alt="Telegram" /></a>
-<a href="https://instagram.com/itsallofme_a"><img src="./kontak-instagram.svg" width="35" alt="Instagram" /></a>
-<a href="https://tiktok.com/@eavtoc_a"><img src="./kontak-tiktok.svg" width="35" alt="TikTok" /></a>
-<a href="https://x.com/eavtoc_a"><img src="./kontak-x.svg" width="35" alt="X" /></a>
+<a href="mailto:me@eavtoc.biz.id"><img src="./footer-email.jpg" width="16%" alt="Email" /></a><a href="https://wa.me/6285174137427"><img src="./footer-whatsapp.jpg" width="16%" alt="WhatsApp" /></a><a href="https://t.me/eavtoc"><img src="./footer-telegram.jpg" width="16%" alt="Telegram" /></a><a href="https://instagram.com/itsallofme_a"><img src="./footer-instagram.jpg" width="16%" alt="Instagram" /></a><a href="https://tiktok.com/@eavtoc_a"><img src="./footer-tiktok.jpg" width="16%" alt="TikTok" /></a><a href="https://x.com/eavtoc_a"><img src="./footer-x.jpg" width="16%" alt="X" /></a>
 
 </div>
-
-<img src="./footer-bg.jpg" width="100%" alt="" />
