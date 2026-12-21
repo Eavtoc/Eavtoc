@@ -35,7 +35,7 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 - [Portofolio](https://eavtoc.biz.id) — portofolio pribadi dua bahasa, Indonesia dan English
 - [Auto Caption](https://eavtoc-auto-caption-app.netlify.app) — aplikasi subtitle otomatis dengan ekspor .srt dan .vtt
 - [Ardhana Clip](https://eavtoc-ardhana-clip.netlify.app) — alat potong klip video rasio 9:16 dan 16:9
-- Clipper Video — klip video pendek untuk campaign brand di TikTok
+- [Clipper Video](https://konten.com/signup?ref=EAVTOC) — klip video pendek untuk campaign brand di TikTok
 
 ## Kontak
 
