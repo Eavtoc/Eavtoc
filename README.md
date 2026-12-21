@@ -6,7 +6,7 @@
 
 # Aldi Sudibyo
 
-### Teknisi Elektrikal & Mekanik · Editor Video · AI-Assisted Web Developer
+### Teknisi Elektrikal · Teknisi Perangkat Mobile · Helper Welder · Barista · Editor Video · AI-Assisted Web Developer
 
 Blora, Jawa Tengah, Indonesia
 
