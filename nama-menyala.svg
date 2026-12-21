@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="110" viewBox="0 0 800 110">
+<defs>
+<linearGradient id="g" x1="0%" y1="0%" x2="200%" y2="0%">
+<stop offset="0%" stop-color="#38bdf8"><animate attributeName="stop-color" values="#38bdf8;#818cf8;#34d399;#38bdf8" dur="4s" repeatCount="indefinite"/></stop>
+<stop offset="50%" stop-color="#ffffff"><animate attributeName="stop-color" values="#ffffff;#38bdf8;#ffffff" dur="4s" repeatCount="indefinite"/></stop>
+<stop offset="100%" stop-color="#818cf8"><animate attributeName="stop-color" values="#818cf8;#34d399;#38bdf8;#818cf8" dur="4s" repeatCount="indefinite"/></stop>
+<animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="6s" repeatCount="indefinite"/>
+</linearGradient>
+<filter id="glow" x="-20%" y="-60%" width="140%" height="220%">
+<feGaussianBlur stdDeviation="6" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<text x="400" y="72" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="url(#g)" filter="url(#glow)">Aldi Sudibyo<animate attributeName="opacity" values="1;.82;1" dur="2.4s" repeatCount="indefinite"/></text>
+</svg>

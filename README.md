@@ -1,8 +1,8 @@
-<img src="./banner-hujan.gif" width="100%" alt="Aldi Sudibyo" />
+<img src="./foto-aldi-banner.jpg" width="100%" alt="Aldi Sudibyo" />
 
 <div align="center">
 
-# Aldi Sudibyo
+<img src="./nama-menyala.svg" width="520" alt="Aldi Sudibyo" />
 
 ### Teknisi Elektrikal & Mekanik · Editor Video · AI-Assisted Web Developer
 
@@ -41,11 +41,11 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-me%40eavtoc.biz.id-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:me@eavtoc.biz.id)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285174137427)
-[![Telegram](https://img.shields.io/badge/Telegram-%40eavtoc-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/eavtoc)
-[![Instagram](https://img.shields.io/badge/Instagram-%40itsallofme__a-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/itsallofme_a)
-[![TikTok](https://img.shields.io/badge/TikTok-%40eavtoc__a-black?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@eavtoc_a)
-[![X](https://img.shields.io/badge/X-%40eavtoc__a-black?style=for-the-badge&logo=x&logoColor=white)](https://x.com/eavtoc_a)
+[![Email](https://img.shields.io/badge/Email-me%40eavtoc.biz.id-blue?style=flat&logo=gmail&logoColor=white)](mailto:me@eavtoc.biz.id)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/6285174137427)
+[![Telegram](https://img.shields.io/badge/Telegram-%40eavtoc-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/eavtoc)
+[![Instagram](https://img.shields.io/badge/Instagram-%40itsallofme__a-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/itsallofme_a)
+[![TikTok](https://img.shields.io/badge/TikTok-%40eavtoc__a-black?style=flat&logo=tiktok&logoColor=white)](https://tiktok.com/@eavtoc_a)
+[![X](https://img.shields.io/badge/X-%40eavtoc__a-black?style=flat&logo=x&logoColor=white)](https://x.com/eavtoc_a)
 
 </div>
