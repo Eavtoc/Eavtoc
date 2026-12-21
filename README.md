@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./nama-menyala.svg" width="520" alt="Aldi Sudibyo" />
+# Aldi Sudibyo
 
 ### Teknisi Elektrikal & Mekanik · Editor Video · AI-Assisted Web Developer
 
