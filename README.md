@@ -40,12 +40,14 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 ## Kontak
 
 <div align="center">
-<table width="100%"><tr><td bgcolor="#0d1117" align="center">
+
 <a href="mailto:me@eavtoc.biz.id"><img src="./kontak-email.svg" width="35" alt="Email" /></a>
 <a href="https://wa.me/6285174137427"><img src="./kontak-whatsapp.svg" width="35" alt="WhatsApp" /></a>
 <a href="https://t.me/eavtoc"><img src="./kontak-telegram.svg" width="35" alt="Telegram" /></a>
 <a href="https://instagram.com/itsallofme_a"><img src="./kontak-instagram.svg" width="35" alt="Instagram" /></a>
 <a href="https://tiktok.com/@eavtoc_a"><img src="./kontak-tiktok.svg" width="35" alt="TikTok" /></a>
 <a href="https://x.com/eavtoc_a"><img src="./kontak-x.svg" width="35" alt="X" /></a>
-</td></tr></table>
+
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=90&section=footer" width="100%" alt="" />
