@@ -1,4 +1,4 @@
-<img src="./banner.jpg" width="100%" alt="Aldi Sudibyo" />
+<img src="./banner-aldi.jpg" width="100%" alt="Aldi Sudibyo" />
 
 <div align="center">
 
@@ -39,9 +39,13 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 ## Kontak
 
-- Email: [me@eavtoc.biz.id](mailto:me@eavtoc.biz.id)
-- WhatsApp: [chat langsung](https://wa.me/6285174137427)
-- Telegram: [@eavtoc](https://t.me/eavtoc)
-- Instagram: [@itsallofme_a](https://instagram.com/itsallofme_a)
-- TikTok: [@eavtoc_a](https://tiktok.com/@eavtoc_a)
-- X: [@eavtoc_a](https://x.com/eavtoc_a)
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-me%40eavtoc.biz.id-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:me@eavtoc.biz.id)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285174137427)
+[![Telegram](https://img.shields.io/badge/Telegram-%40eavtoc-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/eavtoc)
+[![Instagram](https://img.shields.io/badge/Instagram-%40itsallofme__a-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/itsallofme_a)
+[![TikTok](https://img.shields.io/badge/TikTok-%40eavtoc__a-black?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@eavtoc_a)
+[![X](https://img.shields.io/badge/X-%40eavtoc__a-black?style=for-the-badge&logo=x&logoColor=white)](https://x.com/eavtoc_a)
+
+</div>
