@@ -8,7 +8,7 @@
 
 Blora, Jawa Tengah, Indonesia
 
-[Portofolio](https://eavtoc.biz.id) · [eavtoc.my.id](https://eavtoc.my.id) · [Email](mailto:me@eavtoc.biz.id) · [Telegram](https://t.me/eavtoc) · [Instagram](https://instagram.com/itsallofme_a) · [TikTok](https://tiktok.com/@eavtoc_a)
+[Portofolio](https://eavtoc.biz.id) · [TopUp Game](https://eavtoc.my.id) · [Email](mailto:me@eavtoc.biz.id) · [Telegram](https://t.me/eavtoc) · [Instagram](https://instagram.com/itsallofme_a) · [TikTok](https://tiktok.com/@eavtoc_a)
 
 </div>
 
