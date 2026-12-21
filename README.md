@@ -31,7 +31,7 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 ## Proyek
 
-- [eavtoc.my.id](https://eavtoc.my.id) — web top up game dengan pemesanan lewat WhatsApp
+- [TopUp Game](https://eavtoc.my.id) — web top up game dengan pemesanan lewat WhatsApp
 - [Portofolio](https://eavtoc.biz.id) — portofolio pribadi dua bahasa, Indonesia dan English
 - [Auto Caption](https://eavtoc-auto-caption-app.netlify.app) — aplikasi subtitle otomatis dengan ekspor .srt dan .vtt
 - [Ardhana Clip](https://eavtoc-ardhana-clip.netlify.app) — alat potong klip video rasio 9:16 dan 16:9
