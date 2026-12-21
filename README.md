@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=90&section=header" width="100%" alt="" />
+
 <img src="./foto-aldi-banner.jpg" width="100%" alt="Aldi Sudibyo" />
 
 <div align="center">
