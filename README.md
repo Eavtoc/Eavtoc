@@ -68,3 +68,8 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 - [TikTok](https://tiktok.com/@eavtoc_a) — video pendek dan konten gaming
 
+
+## Fokus Belajar
+
+- Pengembangan web dengan HTML, CSS, dan JavaScript
+
