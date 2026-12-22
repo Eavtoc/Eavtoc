@@ -64,3 +64,5 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 - [Telegram](https://t.me/eavtoc) — hubungi saya di Telegram
 
+- [Instagram](https://instagram.com/itsallofme_a) — keseharian dan update terbaru
+
