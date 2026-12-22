@@ -66,3 +66,5 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 - [Instagram](https://instagram.com/itsallofme_a) — keseharian dan update terbaru
 
+- [TikTok](https://tiktok.com/@eavtoc_a) — video pendek dan konten gaming
+
