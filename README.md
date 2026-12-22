@@ -73,3 +73,5 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 - Pengembangan web dengan HTML, CSS, dan JavaScript
 
+- Otomasi dan pemanfaatan AI untuk pekerjaan yang lebih efisien
+
