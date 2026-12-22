@@ -62,3 +62,5 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 - [Email](mailto:me@eavtoc.biz.id) — untuk kerja sama dan pertanyaan
 
+- [Telegram](https://t.me/eavtoc) — hubungi saya di Telegram
+
