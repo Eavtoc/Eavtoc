@@ -77,3 +77,5 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 - Editing video dan pembuatan konten digital
 
+- Teknologi printer, jaringan, dan troubleshooting perangkat
+
