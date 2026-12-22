@@ -75,3 +75,5 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 - Otomasi dan pemanfaatan AI untuk pekerjaan yang lebih efisien
 
+- Editing video dan pembuatan konten digital
+
