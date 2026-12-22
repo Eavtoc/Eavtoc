@@ -58,3 +58,5 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 - [Portofolio](https://eavtoc.biz.id) — profil, pengalaman, dan proyek saya
 
+- [TopUp Game](https://eavtoc.my.id) — web top up game dengan pemesanan lewat WhatsApp
+
