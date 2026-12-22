@@ -79,3 +79,6 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 - Teknologi printer, jaringan, dan troubleshooting perangkat
 
+
+Terima kasih sudah mampir ke profil saya. Silakan hubungi saya melalui tautan di atas.
+
