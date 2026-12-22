@@ -82,3 +82,8 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 Terima kasih sudah mampir ke profil saya. Silakan hubungi saya melalui tautan di atas.
 
+
+## Diskusi
+
+Punya pertanyaan tentang portofolio atau proyek saya? Silakan mulai diskusi di [GitHub Discussions](https://github.com/Eavtoc/Eavtoc/discussions).
+
