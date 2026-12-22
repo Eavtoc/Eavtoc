@@ -60,3 +60,5 @@ Di luar pekerjaan lapangan, saya membangun web dan alat digital sendiri, mengedi
 
 - [TopUp Game](https://eavtoc.my.id) — web top up game dengan pemesanan lewat WhatsApp
 
+- [Email](mailto:me@eavtoc.biz.id) — untuk kerja sama dan pertanyaan
+
